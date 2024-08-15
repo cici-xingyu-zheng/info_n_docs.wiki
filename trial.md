@@ -1,10 +1,6 @@
 Welcome to the info_n_docs wiki!
 ## CiCi Xingyu Zheng
 
-<html>
-<img align="right" height="150" src="https://github.com/cici-xingyu-zheng/info_n_docs/blob/main/wiki_images/IMG_0652.jpg>
-</html>
-
 ![](https://github.com/cici-xingyu-zheng/info_n_docs/blob/main/wiki_images/IMG_0652.jpg)
 
 Email: [xinzheng@cshl.edu](mailto:xinzheng@cshl.edu)\
